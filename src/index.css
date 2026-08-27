@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #FDFDFD;
+    color: #111111;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Clean Minimalism Status Badges */
+.ink-stamp {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+  border-width: 1px;
+  border-style: solid;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  transition: all 0.15s ease-in-out;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.ink-stamp:hover {
+  filter: brightness(0.97);
+}
+
+.ink-stamp-cleared {
+  color: #059669;
+  border-color: #A7F3D0;
+  background-color: #ECFDF5;
+}
+.dark .ink-stamp-cleared {
+  color: #34D399;
+  border-color: #065F46;
+  background-color: rgba(6, 95, 70, 0.25);
+}
+
+.ink-stamp-low {
+  color: #0D9488;
+  border-color: #99F6E4;
+  background-color: #F0FDFA;
+}
+.dark .ink-stamp-low {
+  color: #2DD4BF;
+  border-color: #115E59;
+  background-color: rgba(17, 94, 89, 0.25);
+}
+
+.ink-stamp-medium {
+  color: #D97706;
+  border-color: #FDE68A;
+  background-color: #FFFBEB;
+}
+.dark .ink-stamp-medium {
+  color: #FBBF24;
+  border-color: #78350F;
+  background-color: rgba(120, 53, 15, 0.25);
+}
+
+.ink-stamp-high {
+  color: #E11D48;
+  border-color: #FECDD3;
+  background-color: #FFF1F2;
+}
+.dark .ink-stamp-high {
+  color: #FB7185;
+  border-color: #881337;
+  background-color: rgba(136, 19, 55, 0.25);
+}
+
+.ink-stamp-unresolved {
+  color: #64748B;
+  border-color: #CBD5E1;
+  background-color: #F8FAFC;
+}
+.dark .ink-stamp-unresolved {
+  color: #94A3B8;
+  border-color: #334155;
+  background-color: rgba(51, 65, 85, 0.25);
+}
+
+.ink-stamp-error {
+  color: #DC2626;
+  border-color: #FECACA;
+  background-color: #FEF2F2;
+}
+.dark .ink-stamp-error {
+  color: #F87171;
+  border-color: #7F1D1D;
+  background-color: rgba(127, 29, 29, 0.25);
+}
+
+/* Minimal subtle surface treatment */
+.bg-minimal-canvas {
+  background-color: #FDFDFD;
+}
+.dark .bg-minimal-canvas {
+  background-color: #0C0D0E;
+}
+
+/* Custom minimal scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E5E7EB;
+  border-radius: 9999px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #2A2E37;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D1D5DB;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #3B414E;
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Clearance Compass",
+  "description": "Screenplay rights & legal clearance research agent featuring entity extraction, precleared rights lookup, multi-round web research & critic self-evaluation loops, and an interactive legal case-file dossier risk map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
